@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filtro de contenido con JavaScript</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <h1>Filtro de contenido</h1>
+  <p>Ejemplo de filtrado dinámico usando JavaScript y manipulación del DOM.</p>
+
+  <select id="filtro">
+    <option value="todos">Ver todos</option>
+    <option value="frontend">Frontend</option>
+    <option value="backend">Backend</option>
+    <option value="otros">Otros</option>
+  </select>
+
+  <div class="contenedor">
+    <div class="item" data-tipo="frontend">HTML & CSS</div>
+    <div class="item" data-tipo="frontend">JavaScript</div>
+    <div class="item" data-tipo="backend">Node.js</div>
+    <div class="item" data-tipo="otros">Git</div>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>
